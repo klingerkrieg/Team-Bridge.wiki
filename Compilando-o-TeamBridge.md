@@ -1,39 +1,25 @@
-Primeiramente instale o Visual Studio Community 2017 para C++ - https://www.visualstudio.com/pt-br/downloads/.
+1 - Primeiramente instale o Visual Studio Community 2017 para C++ - https://www.visualstudio.com/pt-br/downloads/.
 
-Para compilar o TeamBridge é necessário baixar os projetos dos quais ele depende, segue os links para as dependências:
+2 - Para compilar o TeamBridge é necessário baixar os projetos dos quais ele depende, segue os links para as dependências:
 
 * VRPN - https://github.com/vrpn/vrpn
 * MysqlConnector C++ 1.1.9 - https://dev.mysql.com/downloads/connector/cpp/
 * boost_1_65_1 - http://www.boost.org/users/history/version_1_65_1.html
+* Leap Motion SDK Orion - https://developer.leapmotion.com/get-started/
+* Kinect SDK 1.7 para Kinect V1 - https://www.microsoft.com/en-us/download/details.aspx?id=36996
+* Kinect SDK 1.8 para Kinect V2 - https://www.microsoft.com/en-us/download/details.aspx?id=40278
 
 Somente o módulo de terapia depende do MysqlConnector, o módulo de compatibilidade pode ser compilado sem o módulo de terapia, basta comentar a constante THERAPY_MODULE em "VariabilitiesConfig.h"
 
-Uma vez que o VRPN o boost_1_65_1 e o TeamBridge sejam baixados coloque-os dentro do mesmo diretório, exemplo:
 
-``
-d:/workspace/vrpn
-d:/workspace/boost_1_65_1
-d:/workspace/team-bridge
-``
+3 - Abra o projeto do VRPN com o Visual Studio 2017, atualizando todo o projeto para essa versão, após a atualização deverá ser possível compilar sem erros, compile o projeto de nome "vrpn".
 
-Renomeie o VRPN para "vrpn-master-2017-up" e abra o projeto com o Visual Studio 2017, atualizando todo o projeto para essa versão, após a atualização deverá ser possível compilar sem erros.
+4 - Faça a compilação do boost pelo arquivo bootstrap.bat e crie uma variável de ambiente chamada **BOOST** que aponte para a pasta raiz do boost.
 
-Faça a compilação do boost pelo arquivo bootstrap.bat
+5 - Após instalar o MysqlConnector C++ crie uma variável de ambiente chamada **MYSQL_CONNECTORCPP** que aponte para o diretório raiz do Mysql Connector C++.
 
-A solução do TeamBridge está configurada para encontrar essas dependências através do caminho relativo, por isso é importante que estejam no mesmo diretório com esses nomes nas pastas.
+6 - Crie uma variável de ambiente chamada **VRPN** que aponte para o diretório raiz do VRPN.
 
-Após instalar o MysqlConnector C++ será necessário configurar o local de instalação em:
+A instalação da SDK do Kinect e do Leap Motion deverão criar automaticamente as variáveis de ambiente **KINECTSDK10_DIR** e **LEAP_SDK**, caso isso não ocorra a criação delas será necessária.
 
-``
-team-bridge-client >> Properties >> Linker >> General >> Aditional Library Directories
-team-bridge-client >> Properties >> VC++ Directories >> Include Directories
-``
-
-Após a instalação da SDK do Leap Motion será necessário configurar o local de instalação em:
-
-``
-team-bridge-server >> Properties >> Linker >> General >> Aditional Library Directories
-team-bridge-server >> Properties >> VC++ Directories >> Include Directories
-``
-
-A SDK do Kinect está configurada através da variável KINECTSDK10_DIR, então bastará instalar a SDK do Kinect.
+7 - Após essa configuração a compilação do team-bridge-server e team-bridge-client deverá ocorrer sem erros.
