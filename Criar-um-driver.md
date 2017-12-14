@@ -8,3 +8,5 @@ Os tipos de dados são do VRPN:
 
 O Analog foi utilizado no Leap Motion para que a informação de mão fechada ou movimento de pinça fosse reaproveitado da sua própria SDK. Dessa forma Tem-se canal 0 para fechar mão e canal 1 para movimento de pinça.
 
+É possível a utilização de mais de um tipo de dado. Além do Analog o Leap Motion também envia informações do tipo Tracker sobre cada ponto capturado.
+
