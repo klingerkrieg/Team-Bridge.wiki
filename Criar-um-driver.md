@@ -1,0 +1,10 @@
+Para criar um novo driver siga o exemplo dos drivers para NEDGlove, LeapMotion ou Kinect criados dentro do projeto team-bridge-server. Mas antes escolha o melhor tipo de dado para o seu dispositivo.
+
+Os tipos de dados são do VRPN:
+ * Tracker - Posição em um ambiente 3D, utilizado no Leap Motion e Kinect.
+ * Analog - São canais onde será passada uma informação numérica, utilizado no Leap Motion e NEDGlove.
+ * Button - Passa informação quando um botão é pressionado, não houve necessidade de criação de um driver para isso, o Physiohappy usa o driver de mouse que utiliza esse tipo de dado. Teclado também utiliza esse tipo de dado.
+
+
+O Analog foi utilizado no Leap Motion para que a informação de mão fechada ou movimento de pinça fosse reaproveitado da sua própria SDK. Dessa forma Tem-se canal 0 para fechar mão e canal 1 para movimento de pinça.
+
