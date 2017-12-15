@@ -1,8 +1,9 @@
 Para iniciar o cliente do TeamBridge você deve passar um arquivo .json que conterá o mapeamento de quais gestos irão acionar comandos.
 
 Segue um exemplo de configuração:
+
 ``
-das
+das"! d"asa
 ``
 {
   "common": {
