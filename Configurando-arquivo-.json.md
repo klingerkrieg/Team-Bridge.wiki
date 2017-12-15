@@ -2,7 +2,7 @@ Para iniciar o cliente do TeamBridge você deve passar um arquivo .json que cont
 
 Segue um exemplo de configuração:
 
-`
+``
 {
   "common": {
     //Essas informações gerais são opcionais
@@ -42,4 +42,4 @@ Segue um exemplo de configuração:
     }
   ]
 }
-`
+``
