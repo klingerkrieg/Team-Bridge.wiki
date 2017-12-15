@@ -28,6 +28,9 @@ Seguindo e exemplo do interpretador do NEDGlove.
 
 2 - Crie uma constante dentro de **KeyMap.h** para cada gesto que você pretende interpretar.
 
+Caso seja um novo dispositivo, crie também uma constante para o DevType e modifique a constante **DEVTYPE_STR**.
+E modifique o método **setDevType(std::string devType)**
+
 3 - Um gesto pode conter configurações adicionais como, ângulo ou força que o jogador deve realizar. Já existem vários parâmetros pré-definidos, recomenda-se a utilização dos parâmetros já existentes. Porém caso necessário, é possível criar um novo parâmetro. Para isso insira a leitura desse parâmetro dentro do método construtor do KeyMap **KeyMap(json js)**. Lembre-se de também modificar o método **KeyMap::toString()** para que seja possível verificar se a leitura do .json foi feita da forma correta.
 
 4 - Deverá ser criada uma classe dentro do pacote **GestureRecognizer** para essa interpretação.
@@ -44,10 +47,24 @@ Ele deverá retornar um inteiro:
 * 0 - Não está ocorrendo
 * 1 - Está ocorrendo
 
-o void *data pode ser convertido para o dado esperado:
+O void *data pode ser convertido para o dado esperado:
 ```c++
 int NEDGloveGestures::closed(void * data, KeyMap *keyMap) {
 	vrpn_ANALOGCB * a = (vrpn_ANALOGCB*)data;
 ```
 
+5 - Por último basta configurar um arquivo .json para utilizar esse gesto.
 
+## ConfigEditor (Editor do .json)
+
+O Editor de configurações foi construído para o NODE.JS, node-webkit-v0.11.5. O arquivo run.bat executa a aplicação.
+
+Recomenda-se a criação da configuração no ConfigEditor, para isso:
+
+Crie uma div dentro do **teamOptions.html**.
+
+Essa div deverá ter obrigatoriamente:
+* Um campo hidden com o devType
+* Um campo com a key
+
+As opções dos comandos a serem acionados são incluídos automaticamente.
