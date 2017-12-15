@@ -10,3 +10,8 @@ O Analog foi utilizado no Leap Motion para que a informação de mão fechada ou
 
 É possível a utilização de mais de um tipo de dado. Além do Analog o Leap Motion também envia informações do tipo Tracker sobre cada ponto capturado.
 
+Após a criação das classes do driver é necessário incluí-la na classe vrpn_Generic_server_object.
+
+O arquivo **vrpn.cfg** deverá conter a configuração para o novo driver:
+`#vrpn_NEDGlove Analog0	3	115200`
+
