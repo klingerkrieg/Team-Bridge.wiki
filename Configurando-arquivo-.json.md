@@ -28,15 +28,18 @@ Segue um exemplo de configuração:
     },
     {
       "divClass": "handTop",
-      "dev": "Tracker1@localhost", //configurado para o segundo esqueleto detectado pelo Kinect
+      "dev": "Tracker1@localhost", //configurado para o segundo esqueleto
+                                   //detectado pelo Kinect
       "key": "KINECT_RIGHT_HAND_TOP",
       "x": 0,
       "coordinateMod": ">=",
       "y": 3,
-      "toKeyWhile": "B", //Irá repetir a chamada dessa tecla enquanto o gesto estiver ocorrendo
+      "toKeyWhile": "B", //Irá repetir a chamada dessa tecla enquanto
+                         // o gesto estiver ocorrendo
       "saveData": "handPos"
 
-      //Caso seja necessário pode-se adicionar um novo parâmetro e adicionar a sua leitura no construtor da classe KeyMap.h
+      //Caso seja necessário pode-se adicionar um novo parâmetro
+      //e adicionar a sua leitura no construtor da classe KeyMap.h
 
     }
   ]
