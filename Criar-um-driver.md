@@ -1,18 +1,18 @@
 Para criar um novo driver siga o exemplo dos drivers para NEDGlove, LeapMotion ou Kinect criados dentro do projeto team-bridge-server. Mas antes escolha o melhor tipo de dado para o seu dispositivo.
 
 Os tipos de dados são do VRPN:
- * Tracker - Posição em um ambiente 3D, utilizado no Leap Motion e Kinect.
- * Analog - São canais onde será passada uma informação numérica, utilizado no Leap Motion e NEDGlove.
- * Button - Passa informação quando um botão é pressionado, não houve necessidade de criação de um driver para isso, o Physiohappy usa o driver de mouse que utiliza esse tipo de dado. Teclado também utiliza esse tipo de dado.
+ * Tracker - Posição em um ambiente 3D. Utilizado no Leap Motion e Kinect.
+ * Analog - São canais onde será passada uma informação numérica. Utilizado no Leap Motion e NEDGlove.
+ * Button - Passa informação quando um botão é pressionado. Não houve necessidade de criação de um driver para isso, o Physiohappy usa o driver de mouse que utiliza esse tipo de dado. Teclado também utiliza esse tipo de dado.
 
 
 O Analog foi utilizado no Leap Motion para que a informação de mão fechada ou movimento de pinça fosse reaproveitado da sua própria SDK. Dessa forma Tem-se canal 0 para fechar mão e canal 1 para movimento de pinça.
 
-É possível a utilização de mais de um tipo de dado. Além do Analog o Leap Motion também envia informações do tipo Tracker sobre cada ponto capturado.
+É possível a utilização de mais de um tipo de dado. Além do Analog, o Leap Motion também envia informações do tipo Tracker sobre cada ponto capturado.
 
-Após a criação das classes do driver é necessário incluí-la na classe vrpn_Generic_server_object.
+Após a criação das classes do driver é necessário incluí-la na classe **vrpn_Generic_server_object**.
 
 O arquivo **vrpn.cfg** deverá conter a configuração para o novo driver:
 
-`#vrpn_NEDGlove Analog0	3	115200`
+`vrpn_NEDGlove Analog0	3	115200`
 
