@@ -3,9 +3,7 @@ Para que todos os testes executem adequadamente é necessário configurar uma ba
 1 - Para isso inicie o MysqlServer e crie um schema, execute o **mysql_schema.sql** no schema criado.
 
 2 - Configure os dados para acesso à esse schema em:
-``
-clientUnitTest >> dbConfig.h
-``
+`clientUnitTest >> dbConfig.h`
 
 3 - Após a configuração, basta entrar na aba "Test Explorer" e executar "Run All"
 
