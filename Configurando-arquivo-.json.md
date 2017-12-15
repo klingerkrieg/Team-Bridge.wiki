@@ -17,13 +17,15 @@ Segue um exemplo de configuração:
   "keys": [
     {
       "divClass": "handTop", //identifica o nome da classe no ConfigEditor
-      "dev": "Tracker0@localhost", //configurado para o primeiro esqueleto detectado pelo Kinect
+      "dev": "Tracker0@localhost", //configurado para o primeiro esqueleto
+                                   // detectado pelo Kinect
       "key": "KINECT_RIGHT_HAND_TOP", //constante definida em KeymMap.h
       "x": 0, //parâmetros adicionais
       "coordinateMod": ">=",
       "y": 3,
       "toKeyDown": "A", //Tecla que será acionada quando o gesto for iniciado
-      "toKeyUp": "A", //Tecla que será liberada quando o gesto não estiver mais ocorrendo
+      "toKeyUp": "A", //Tecla que será liberada quando o gesto não estiver
+                      //mais ocorrendo
       "saveData": "handPos" //Caso queira salvar os dados desse gesto no banco
     },
     {
