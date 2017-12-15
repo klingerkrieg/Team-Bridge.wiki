@@ -1,3 +1,5 @@
+# C++ - Lado servidor
+
 Para criar um novo driver siga o exemplo dos drivers para NEDGlove, LeapMotion ou Kinect criados dentro do projeto team-bridge-server. Mas antes escolha o melhor tipo de dado para o seu dispositivo.
 
 Os tipos de dados são do VRPN:
@@ -16,3 +18,15 @@ O arquivo **vrpn.cfg** deverá conter a configuração para o novo driver:
 
 `vrpn_NEDGlove Analog0	3	115200`
 
+# C++ - Lado cliente
+
+Caso o seu driver utilize dados do tipo Analog ou Tracker pode ser necessária a criação de uma classe no lado cliente que interprete os dados recebidos.
+
+Seguindo e exemplo do interpretador do NEDGlove.
+
+- Insira uma constante dentro de **KeyMap.h** para cada gesto que você pretende interpretar.
+
+1 - Deverá ser criada uma classe dentro do pacote **GestureRecognizer** para essa interpretação.
+2 - Essa classe deve obrigatoriamente estender a classe **AbstractGestureRecognizer**. Ela até poderá estender outras, porém a AbstractGestureRecognizer deve ser a primeira.
+3 - A AbstractGestureRecognizer possui um método abstrato: `assignChecker(std::vector<KeyMap> &map)`
+Esse método serve para indicar qual método é responsável por qual constante que foi definida no **KeyMap.h**.
