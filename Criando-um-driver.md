@@ -26,10 +26,10 @@ Seguindo e exemplo do interpretador do NEDGlove.
 
 1 - A configuração da tradução de um gesto para uma tecla está presente nos arquivos .json, [conheça a estrutura do json](https://github.com/klingerkrieg/Team-Bridge/wiki/Configurando-arquivo-.json).
 
-2 - Crie uma constante dentro de **KeyMap.h** para cada gesto que você pretende interpretar.
+2 - Crie uma constante dentro de **KeyMap.h** para cada gesto que você pretende interpretar. Adicione a constante criada dentro do método **create_configToScanCode**.
 
-Caso seja um novo dispositivo, crie também uma constante para o DevType e modifique a constante **DEVTYPE_STR**.
-E modifique o método **setDevType(std::string devType)**
+Caso seja um novo dispositivo, crie também uma constante para o DevType, modifique a constante **DEVTYPE_STR**
+e modifique o método **setDevType(std::string devType)** ainda do **KeyMap.h**.
 
 3 - Um gesto pode conter configurações adicionais como, ângulo ou força que o jogador deve realizar. Já existem vários parâmetros pré-definidos, recomenda-se a utilização dos parâmetros já existentes. Porém caso necessário, é possível criar um novo parâmetro. Para isso insira a leitura desse parâmetro dentro do método construtor do KeyMap **KeyMap(json js)**. Lembre-se de também modificar o método **KeyMap::toString()** para que seja possível verificar se a leitura do .json foi feita da forma correta.
 
@@ -37,21 +37,16 @@ E modifique o método **setDevType(std::string devType)**
 
 2 - Essa classe deve obrigatoriamente estender a classe **AbstractGestureRecognizer**. Ela até poderá estender outras, porém a AbstractGestureRecognizer deve ser a primeira.
 
-3 - A AbstractGestureRecognizer possui um método abstrato: `assignChecker(std::vector<KeyMap> &map)`
+3 - A AbstractGestureRecognizer possui um método abstrato: `assignChecker(CheckerSubject *checker, KeyMap *keyMap)`
 Esse método serve para indicar qual método é responsável pela constante que foi definida no **KeyMap.h**.
 
-4 - Deve-se criar o método que irá interpretar os dados e dizer se o gesto está ocorrendo ou não, esse método deve conter a seguinte assinatura: **int nomeDoMetodo(void *data, KeyMap *keyMap)**
+4 - Deve-se criar o método que irá interpretar os dados e dizer se o gesto está ocorrendo ou não, esse método deve conter uma das seguintes assinaturas: **int nomeDoMetodo(SkeletonPart skelPart, KeyMap * keyMap);** caso seja do tipo Tracker, **int nomeDoMetodo(vrpn_ANALOGCB a, KeyMap * keyMap);** ou **int nomeDoMetodo(vrpn_BUTTONCB b, KeyMap * keyMap);**
 
-Ele deverá retornar um inteiro:
+O método deverá retornar um inteiro:
 * -1 - Não é possível identificar (Normalmente quando o dado não é referente ao gesto)
 * 0 - Não está ocorrendo
 * 1 - Está ocorrendo
 
-O void *data pode ser convertido para o dado esperado:
-```c++
-int NEDGloveGestures::closed(void * data, KeyMap *keyMap) {
-	vrpn_ANALOGCB * a = (vrpn_ANALOGCB*)data;
-```
 
 5 - Por último basta configurar um arquivo .json para utilizar esse gesto.
 
@@ -67,4 +62,10 @@ Essa div deverá ter obrigatoriamente:
 * Um campo hidden com o devType
 * Um campo com a key
 
-As opções dos comandos a serem acionados são incluídos automaticamente.
+Por fim modifique a variável em **main.js** com o nome da classe da div que você criou e o título que aparecerá na caixa de opções de gestos:
+
+
+```
+var teamActions = [{class:"nedGloveGrab", title:"[NEDGlove] Fechar mão"},
+                    {class:"nedGlovePinch", title:"[NEDGlove] Movimento de pinça"}];
+```
