@@ -49,4 +49,5 @@ Segue um exemplo de configuração:
 ```
 
 A propriedade "handWidthInterval": 0.4 só existe no tipo **handTop**, é o intervalo para detecção da posição das mãos no eixo X, é possível modificar o valor, mas o 0.4 foi identificado como valor ideal:
+
 ![Intervalo para mãos em X](https://github.com/klingerkrieg/Team-Bridge/blob/master/ConfigEditor/img/humanTopHandXInterval.png?raw=true)
