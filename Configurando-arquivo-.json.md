@@ -10,8 +10,7 @@ Segue um exemplo de configuração:
     "host": "",
     "database": "",
     "user": "",
-    "passwd": "",
-    "KINECT_X_INTERVAL": 0.35
+    "passwd": ""
   },
 //Dentro da chave keys poderá existir várias configurações
   "keys": [
@@ -22,6 +21,7 @@ Segue um exemplo de configuração:
       "key": "KINECT_RIGHT_HAND_TOP", //constante definida em KeymMap.h
       "x": 0, //parâmetros adicionais
       "coordinateMod": ">=",
+      "handWidthInterval": 0.4, //Intervalo do eixo X para detecção de posição das mãos a figura a seguir exemplifica.
       "y": 3,
       "toKeyDown": "A", //Tecla que será acionada quando o gesto for iniciado
       "toKeyUp": "A", //Tecla que será liberada quando o gesto não estiver
@@ -47,3 +47,6 @@ Segue um exemplo de configuração:
   ]
 }
 ```
+
+A propriedade "handWidthInterval": 0.4, é o intervalo para detecção da posição das mãos no eixo X, é possível modificar o valor, mas o 0.4 foi identificado como valor ideal:
+![Intervalo para mãos em X](https://github.com/klingerkrieg/Team-Bridge/blob/master/ConfigEditor/img/humanTopHandXInterval.png?raw=true)
