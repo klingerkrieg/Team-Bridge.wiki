@@ -12,7 +12,7 @@ O nome será utilizado pelo cliente, nesse caso se o cliente e servidor estivere
 
 Se for um dispositivo de tracking, pode ser testado com o VRPNViewer. Para isso abra o projeto **vrpnViewer** com o Unity e compile. Após ligar o servidor abra o VRPNViewer. Caso tenha mudado o nome do dispositivo configure corretamente no VRPNViewer.
 
-Antes de utilizar o Team-Bridge-Client crie um arquivo com o mapeamento das teclas, você pode usar o ConfigEditor para criar esse arquivo. Após salvar o .json copie-o para a pasta onde o cliente foi compilado, para facilitar crie um .bat com o seguinte conteúdo:
+Antes de utilizar o Client crie um arquivo com o mapeamento das teclas, você pode usar o ConfigEditor para criar esse arquivo. Após salvar o .json copie-o para a pasta onde o cliente foi compilado, para facilitar crie um .bat com o seguinte conteúdo:
 
 ```
 team-bridge-client.exe -f [nomedoarquivo].json
