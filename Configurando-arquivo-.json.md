@@ -1,3 +1,10 @@
+## ConfigEditor
+
+A configuração pode ser feita através do ConfigEditor.
+Basta fazer do download do [Node Webkit](https://nwjs.io/) (v0.11) e configurar o seu local no .bat do projeto.
+
+## Estrutura do .json:
+
 Para iniciar o cliente do TeamBridge você deve passar um arquivo .json que conterá o mapeamento de quais gestos irão acionar comandos.
 
 Segue um exemplo de configuração:
@@ -51,3 +58,5 @@ Segue um exemplo de configuração:
 A propriedade "handWidthInterval": 0.4 só existe no tipo **handTop**, é o intervalo para detecção da posição das mãos no eixo X, é possível modificar o valor, mas o 0.4 foi identificado como valor ideal:
 
 ![Intervalo para mãos em X](https://github.com/klingerkrieg/Team-Bridge/blob/master/ConfigEditor/img/humanTopHandXInterval.png?raw=true)
+
+
