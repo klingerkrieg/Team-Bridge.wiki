@@ -23,3 +23,12 @@ Somente o módulo de terapia depende do MysqlConnector, o módulo de compatibili
 A instalação da SDK do Kinect e do Leap Motion deverão criar automaticamente as variáveis de ambiente **KINECTSDK10_DIR**, **KINECTSDK20_DIR** e **LEAP_SDK**, caso isso não ocorra a criação delas será necessária.
 
 7 - Após essa configuração a compilação do team-bridge-server e team-bridge-client deverá ocorrer sem erros.
+
+
+O diagrama abaixo apresenta as classes responsáveis pelo armazenamento das informações, no caso quando a variabilidade está desativada as classes Db, Storage e FileParser não são compiladas.
+
+![Armazenamento](https://raw.githubusercontent.com/klingerkrieg/Team-Bridge/master/uml/cliente-storage.png)
+
+O diagrama abaixo apresenta as mesmas classes mais detalhadas:
+
+![Armazenamento](https://raw.githubusercontent.com/klingerkrieg/Team-Bridge/master/uml/keymapdetail.png)
