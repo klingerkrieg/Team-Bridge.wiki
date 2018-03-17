@@ -12,9 +12,6 @@ O Analog foi utilizado no Leap Motion para que a informação de mão fechada ou
 
 É possível a utilização de mais de um tipo de dado. Além do Analog, o Leap Motion também envia informações do tipo Tracker sobre cada ponto capturado.
 
-A figura a seguir apresenta o UML da parte servidor, onde estarão os drivers:
-![Lado servidor](https://raw.githubusercontent.com/klingerkrieg/Team-Bridge/master/uml/server3.png)
-
 
 Após a criação das classes do driver é necessário incluí-la na classe **vrpn_Generic_server_object**.
 
