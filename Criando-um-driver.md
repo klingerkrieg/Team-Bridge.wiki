@@ -77,5 +77,5 @@ var teamActions = [{class:"nedGloveGrab", title:"[NEDGlove] Fechar mão"},
                     {class:"nedGlovePinch", title:"[NEDGlove] Movimento de pinça"}];
 ```
 
-O diagrama abaixo apresenta as mesmas classes de gestos detalhadas:
+O diagrama abaixo apresenta as mesmas classes, porém, detalhadas:
 ![Classes de gestos](https://raw.githubusercontent.com/klingerkrieg/Team-Bridge/master/uml/gestures.png)
