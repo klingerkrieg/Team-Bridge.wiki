@@ -17,3 +17,6 @@ Ela utiliza o [https://github.com/vrpn/vrpn](VRPN) oficial, dessa forma é neces
 
 O diagrama UML abaixo dá uma visão geral das classes do projeto:
 ![Visão geral](https://raw.githubusercontent.com/klingerkrieg/Team-Bridge/master/uml/cliente-hook.png)
+
+A figura acima mostra a interação entre as classes desenvolvidas nessa pesquisa e as classes do VRPN. A linha em vermelho é o primeiro passo a ser executado, a leitura do arquivo de configuração e a criação da tabela de comandos a serem convertidos.
+
