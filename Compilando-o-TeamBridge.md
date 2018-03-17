@@ -24,6 +24,7 @@ A instalação da SDK do Kinect e do Leap Motion deverão criar automaticamente 
 
 7 - Após essa configuração a compilação do team-bridge-server e team-bridge-client deverá ocorrer sem erros.
 
+### Arquitetura
 
 O diagrama abaixo apresenta as classes responsáveis pelo armazenamento das informações, no caso quando a variabilidade está desativada as classes Db, Storage e FileParser não são compiladas.
 
