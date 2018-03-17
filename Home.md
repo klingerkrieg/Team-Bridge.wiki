@@ -14,3 +14,6 @@ A figura a seguir apresenta a arquitetura do projeto:
 ![Arquitetura](https://raw.githubusercontent.com/klingerkrieg/Team-Bridge/master/uml/arquitetura.png)
 
 Ela utiliza o [https://github.com/vrpn/vrpn](VRPN) oficial, dessa forma é necessário um cliente e servidor, nesse caso o servidor estará conectado ao dispositivo de entrada e o cliente será responsável por entender os gestos, chamar os comandos de teclado ou mouse e armazenar os dados capturados.
+
+O diagrama UML abaixo dá uma visão geral das classes do projeto:
+![Visão geral](https://raw.githubusercontent.com/klingerkrieg/Team-Bridge/master/uml/cliente-hook.png)
