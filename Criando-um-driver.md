@@ -27,7 +27,7 @@ O arquivo **vrpn.cfg** deverá conter a configuração para o novo driver:
 Caso o seu driver utilize dados do tipo Analog ou Tracker pode ser necessária a criação de uma classe no lado cliente que interprete os dados recebidos.
 
 O diagrama abaixo apresenta uma visão geral da família de classes responsáveis pelos gestos:
-![Classes de gestos](https://raw.githubusercontent.com/klingerkrieg/Team-Bridge/master/uml/gestures.png)
+![Classes de gestos](https://raw.githubusercontent.com/klingerkrieg/Team-Bridge/master/uml/observer.png)
 
 Seguindo e exemplo do interpretador do NEDGlove.
 
