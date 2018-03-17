@@ -12,6 +12,10 @@ O Analog foi utilizado no Leap Motion para que a informação de mão fechada ou
 
 É possível a utilização de mais de um tipo de dado. Além do Analog, o Leap Motion também envia informações do tipo Tracker sobre cada ponto capturado.
 
+A figura a seguir apresenta o UML da parte servidor, onde estarão os drivers:
+![Lado servidor](https://raw.githubusercontent.com/klingerkrieg/Team-Bridge/master/uml/server3.png)
+
+
 Após a criação das classes do driver é necessário incluí-la na classe **vrpn_Generic_server_object**.
 
 O arquivo **vrpn.cfg** deverá conter a configuração para o novo driver:
@@ -21,6 +25,9 @@ O arquivo **vrpn.cfg** deverá conter a configuração para o novo driver:
 ## C++ - Lado cliente
 
 Caso o seu driver utilize dados do tipo Analog ou Tracker pode ser necessária a criação de uma classe no lado cliente que interprete os dados recebidos.
+
+O diagrama abaixo apresenta uma visão geral da família de classes responsáveis pelos gestos:
+![Classes de gestos](https://raw.githubusercontent.com/klingerkrieg/Team-Bridge/master/uml/gestures.png)
 
 Seguindo e exemplo do interpretador do NEDGlove.
 
@@ -69,3 +76,6 @@ Por fim modifique a variável em **main.js** com o nome da classe da div que voc
 var teamActions = [{class:"nedGloveGrab", title:"[NEDGlove] Fechar mão"},
                     {class:"nedGlovePinch", title:"[NEDGlove] Movimento de pinça"}];
 ```
+
+O diagrama abaixo apresenta as mesmas classes de gestos detalhadas:
+![Classes de gestos](https://raw.githubusercontent.com/klingerkrieg/Team-Bridge/master/uml/gestures.png)
